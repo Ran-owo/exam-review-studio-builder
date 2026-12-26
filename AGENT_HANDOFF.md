@@ -1,13 +1,11 @@
-# Cross-Agent Handoff Instructions
+# Universal Agent Handoff Prompt (v3.0)
 
-Use this package with any coding or research agent (Codex CLI, Claude Code, Cursor, Gemini, etc.):
+Copy and paste this into **Codex CLI, Gemini, Antigravity, Claude Code, Cursor, or Windsurf**:
 
-1. Read `SKILL.md` in full before writing or modifying any exam review HTML app.
-2. Extract all exam points strictly from the user's supplied notes/photos/documents—never invent textbook formulas or thresholds.
-3. Build a single self-contained `.html` file following all 7 steps in `SKILL.md`.
-4. Before delivering, run:
-   ```bash
-   node scripts/verify_studio.mjs <generated_file.html>
-   ```
-   and confirm all checks (including the 1,000-case MM/MMX-6 fuzz test) pass with exit code `0`.
-5. Never embed real API keys in the HTML or repository; reference the user's Cloudflare Worker proxy URL (`cloudflare-worker/worker.js`) instead.
+> Read `SKILL.md` (and your agent-specific adapter under `agents/<codex|gemini|antigravity|claude>/`).
+> Using the course notes / exam syllabus I provide next, build a complete, 100% offline-capable single-file HTML memorization & exam review studio implementing:
+> 1. Ironclad `先背再默` 3-card micro-session autopilot + anti-spoiler cloze shield
+> 2. Online-adaptive MM/MMX-6 DSR algorithm (`var mmAdapt = { gain, recent, points }`)
+> 3. Dynamic Memory Curve Pro (0–100 efficiency score, rank badge, sawtooth reinforcement wave, time-travel forgetting scrub, 24h forgetting tide, category retention breakdown)
+> 4. Triple anti-loss persistence (`localStorage` + `IndexedDB` + `BM2-`/JSON including `mmAdapt`), XSS & prototype-pollution hardening, dual dark-mode sync, and single-line desktop topbar
+> 5. Verify with `node scripts/verify_studio.mjs` (5/5) and `node scripts/boundary_stress_test.mjs` (12/12) before handing off.
